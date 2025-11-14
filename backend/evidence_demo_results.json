@@ -1,0 +1,70 @@
+{
+  "sentiment_analysis": {
+    "score": 80,
+    "overall_sentiment": "positive",
+    "key_insights": [
+      "Found 2 posts with positive sentiment indicators",
+      "Found 1 posts with negative sentiment indicators",
+      "Overall sentiment reflects authentic audience engagement"
+    ],
+    "evidence": [
+      {
+        "evidence_type": "positive_sentiment_indicator",
+        "source_post_url": "https://instagram.com/p/test1",
+        "snippet": "OMG I love this so much! You're an inspiration!",
+        "ai_justification": "Post contains strong positive sentiment indicators. Words like 'love', 'amazing' indicate genuine positive engagement."
+      },
+      {
+        "evidence_type": "positive_sentiment_indicator",
+        "source_post_url": "https://instagram.com/p/test3",
+        "snippet": "Amazing tips! This really helped me improve my photography skills.",
+        "ai_justification": "Post contains strong positive sentiment indicators. Words like 'love', 'amazing' indicate genuine positive engagement."
+      },
+      {
+        "evidence_type": "negative_sentiment_indicator",
+        "source_post_url": "https://instagram.com/p/test2",
+        "snippet": "This is not your best work tbh.",
+        "ai_justification": "Post contains negative sentiment indicators. Phrases like 'not your best work' suggest critical feedback."
+      }
+    ],
+    "analysis_method": "gemini_evidence_based",
+    "timestamp": "2025-11-14T10:40:23.999205"
+  },
+  "brand_safety_analysis": {
+    "score": 75,
+    "grade": "B+",
+    "risk_level": "low",
+    "key_insights": [
+      "Identified 1 posts with potential brand safety concerns",
+      "Found 3 posts with brand-safe content",
+      "Content analysis suggests careful partner selection recommended"
+    ],
+    "evidence": [
+      {
+        "evidence_type": "brand_safety_risk",
+        "source_post_url": "https://instagram.com/p/test4",
+        "snippet": "My unfiltered thoughts on the recent election...",
+        "ai_justification": "Post contains political_content which may pose brand safety concerns for certain advertisers. Severity: medium."
+      },
+      {
+        "evidence_type": "brand_safe_content",
+        "source_post_url": "https://instagram.com/p/test1",
+        "snippet": "OMG I love this so much! You're an inspiration!",
+        "ai_justification": "Post contains family-friendly content suitable for most brand partnerships."
+      }
+    ],
+    "analysis_method": "gemini_evidence_based",
+    "timestamp": "2025-11-14T10:40:24.229970"
+  },
+  "test_metadata": {
+    "posts_count": 4,
+    "profile_data": {
+      "username": "test_influencer",
+      "biography": "Photography enthusiast sharing tips and inspiration",
+      "followers_count": 10000,
+      "is_verified": false
+    },
+    "demo_method": "mock_gemini_evidence_based",
+    "timestamp": "2025-11-14T10:40:24.376791"
+  }
+}
